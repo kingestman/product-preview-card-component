@@ -1,0 +1,150 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: hsl(30, 38%, 92%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    width: min(100% - 2rem, 37.5rem);
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    margin-inline: auto;
+}
+
+article {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imagesSection {
+    flex-basis: 300px;
+    overflow: hidden;
+    width: 100%;
+    border-radius: 10px 10px 0 10px;
+}
+
+.image {
+    width: 100%;
+    object-fit: cover;
+}
+
+.info {
+    width: min(100% - 3rem, 18.5rem);
+    padding-inline: 32px;
+}
+
+.product {
+    font-family: 'Montserrat';
+    font-size: 12px;
+    letter-spacing: 5px;
+    line-height: auto;
+    color: #6c7289;
+    padding-block-end: 12px;
+}
+
+.heading {
+    font-family: 'Fraunces';
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1;
+    padding-block-end: 16px;
+}
+
+.description {
+    font-family: 'Montserrat';
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 600;
+    color: #6c7289;
+    padding-block-end: 24px;
+}
+
+.discPrice {
+    font-family: 'Fraunces';
+    font-size: 2rem;
+    line-height: 1;
+    font-weight: bold;
+    color: hsl(158, 36%, 37%);
+}
+
+.price {
+    display: flex;
+    gap: 19px;
+    align-items: center;
+    padding-block-end: 20px;
+}
+
+.originalPrice {
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+    font-family: 'Montserrat';
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.addToCart {
+    display: block;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    font-family: 'Montserrat';
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 15.5px 62.5px;
+    display: flex;
+    justify-content: center;
+}
+
+.cart::before {
+    content: '';
+    background-image: url('images/Shape.svg');
+    background-repeat: no-repeat;
+    position: relative;
+    top: 2px;
+    width: 14.4px;
+    height: 16px;
+    display: inline-block;
+    padding-inline-end: 11.61px;
+}
+
+@media screen and (max-width: 572.98px) {
+    article {
+        flex-direction: column;
+    }
+
+    .imagesSection {
+        max-height: 240px;
+    }
+
+    .image {
+        position: relative;
+        top: -130px;
+        border-radius: 10px 10px 0 0px;
+    }
+
+    .info {
+        padding-block: 24px;
+        margin-inline: auto;
+    }
+
+    .addToCart {
+        padding: 15px 92px;
+    }
+}
